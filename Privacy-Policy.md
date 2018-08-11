@@ -18,18 +18,12 @@ otherwise defined in this Privacy Policy.
 Information Collection and Use
 ------------------------------
 
-For a better experience, while using our Service, I may require you to
-provide us with certain personally identifiable information. The
-information that I request is retained on your device and is not
-collected by me in any way
-
 The app does use third party services that may collect information used
 to identify you.
 
 Link to privacy policy of third party service providers used by the app
 
--   [Google Translate](https://www.google.com/intl/en/policies/privacy/)
--   [OCR.space](https://ocr.space/privacypolicy)
+-   [Wikipedia](https://meta.wikimedia.org/wiki/Privacy_policy)
 
 Log Data
 --------
@@ -115,4 +109,4 @@ Contact Us
 
 If you have any questions or suggestions about my Privacy Policy, do not
 hesitate to contact me via
-[email](mailto:quang.lam2807@gmail.com?subject=[Translatium]).
+[email](mailto:quang.lam2807@gmail.com?subject=[Latte]).
